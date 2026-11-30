@@ -8,7 +8,17 @@ Testes de desempenho com **Locust** nos dois pacotes de prática e no projeto an
 - **Pacote B:** Biblioteca e Minicursos.
 - **Projeto anterior:** StockMaster, o sistema de estoque e vendas de ES II.
 
-## Estrutura
+## 🎥 Apresentação e Vídeos de Execução
+
+* **Integrantes:** Alisson Gabriel do Nascimento, Renato de Paiva Belarmino
+
+### 1. Apresentação Online Completa
+* **Vídeo da Apresentação:** [Assistir à apresentação do Trabalho 1](https://www.youtube.com/watch?v=wTAkrrnY_4A)
+### 2. Vídeos das Execuções Individuais (Evidências dos Testes)
+| Suíte / Projeto | Escopo | Link da Gravação |
+| :--- | :--- | :--- |
+| **Pacote A** | Execução dos testes de desempenho (Carga, Estresse e Pico) | [Assistir execução Pacote A](https://www.youtube.com/watch?v=h335EquK-MI) |
+| **Pacote B** | Execução dos testes de desempenho (Carga, Estresse e Pico) | [Assistir execução Pacote B](https://www.youtube.com/watch?v=1sjQtpUATB4) |
 
 ```
 trabalho1-desempenho/
