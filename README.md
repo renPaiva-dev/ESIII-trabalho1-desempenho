@@ -18,7 +18,7 @@ Testes de desempenho com **Locust** nos dois pacotes de prática e no projeto an
 ### 1.1. Apresentação Pacote A
 * **Vídeo da Apresentação:** [Assistir à apresentação do Pacote A](https://youtu.be/MnRuNQl4pJk)
   
-### 1.1. Apresentação Pacote B
+### 1.2. Apresentação Pacote B
 * **Vídeo da Apresentação:** [Assistir à apresentação do Pacote B](https://youtu.be/rOLvMrYki40)
 
 ### 2. Vídeos das Execuções Individuais (Evidências dos Testes)
