@@ -24,8 +24,8 @@ Testes de desempenho com **Locust** nos dois pacotes de prática e no projeto an
 ### 2. Vídeos das Execuções Individuais (Evidências dos Testes)
 | Suíte / Projeto | Escopo | Link da Gravação |
 | :--- | :--- | :--- |
-| **Pacote A** | Execução dos testes de desempenho (Carga, Estresse e Pico) | [Assistir execução Pacote A](https://www.youtube.com/watch?v=h335EquK-MI) |
-| **Pacote B** | Execução dos testes de desempenho (Carga, Estresse e Pico) | [Assistir execução Pacote B](https://www.youtube.com/watch?v=1sjQtpUATB4) |
+| **Pacote A** | Execução dos testes de desempenho  | [Assistir execução Pacote A](https://www.youtube.com/watch?v=h335EquK-MI) |
+| **Pacote B** | Execução dos testes de desempenho  | [Assistir execução Pacote B](https://www.youtube.com/watch?v=1sjQtpUATB4) |
 
 ```
 trabalho1-desempenho/
